@@ -1,3 +1,15 @@
+## Tech Stack
+
+-  React.js
+-  Typescript
+-  TailwindCSS
+-  Shadcn (UI Library)
+-  React Router Dom
+-  Context API
+
+## Bonus Feature
+-  Theme(Light/Dark/System)
+
 ## Getting Started
 
 Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
